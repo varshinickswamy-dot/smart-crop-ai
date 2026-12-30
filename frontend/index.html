@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Crop System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🌱 Smart Crop System</h1>
+
+    <div class="grid">
+
+        <!-- Disease -->
+        <div class="box">
+            <h3>Disease Detection</h3>
+            <input type="file" id="image">
+            <button onclick="detectDisease()">Detect Disease</button>
+            <p id="diseaseResult"></p>
+        </div>
+
+        <!-- Crop -->
+        <div class="box">
+            <h3>Crop Recommendation</h3>
+            <input placeholder="Nitrogen(Kg/ha)" id="N">
+            <input placeholder="Phosphorus(Kg/ha)" id="P">
+            <input placeholder="Potassium(Kg/ha)" id="K">
+            <input placeholder="Temperature(°C)" id="temp">
+            <input placeholder="Humidity(%)" id="hum">
+            <input placeholder="pH(0-14 scale)" id="ph">
+            <input placeholder="Rainfall(mm)" id="rain">
+            <button onclick="recommendCrop()">Recommend Crop</button>
+            <p id="cropResult"></p>
+        </div>
+
+       <!-- Yield -->
+<div class="box">
+
+    <h3>Yield Prediction</h3>
+
+    <div class="input-group">
+        <label>Area</label>
+        <select id="area">
+            <option value="">Select Area</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <label>Crop</label>
+        <select id="crop">
+            <option value="">Select Crop</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <label>Year</label>
+        <select id="year">
+            <option value="">Select Year</option>
+        </select>
+    </div>
+
+    <button onclick="predictYield()">Predict Yield</button>
+
+    <p id="yieldResult"></p>
+
+</div>
+<!-- ✅ CONNECT JS HERE -->
+<script src="script.js"></script>
+
+</body>
+</html>
